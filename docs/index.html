@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>Una sorpresa para ti ✨</title>
+<link rel="stylesheet" href="style.css">
+<body><div id="scenery"></div>
+<canvas id="valley"></canvas><canvas id="sky" aria-hidden="true"></canvas>
+<header><span></span><button id="sound">♫　Sonido desactivado</button></header>
+<div id="flightLayer" aria-hidden="true"></div><main><div id="countdown" hidden></div>
+<section id="lock" hidden><h2>Tienes una sorpresa</h2><form><input required type="password" placeholder="Tu código de regalo" aria-label="Tu código de regalo"><button>Abrir</button></form><p role="alert"></p></section>
+<section id="intro" hidden>
+<small>31 DE DICIEMBRE DE 2026</small><h1><em>2027</em></h1>
+<div id="gift">
+<canvas id="present" width="960" height="660" aria-hidden="true"></canvas>
+<div id="rail"><div id="band"></div><span>Desliza a la derecha</span><i></i><button id="pull" aria-label="Desliza hasta el extremo derecho o pulsa Enter para abrir el regalo"><b>✦</b></button></div>
+</div></section>
+<section hidden id="album"><small>RECUERDOS DE 2026</small><h2 id="recipient"><button id="reform" title="Vuelve a reunir las estrellas"><canvas id="stardust" aria-hidden="true"></canvas></button></h2><p id="greeting"></p>
+<div class="photos"><button id="prev" aria-label="Anterior">‹</button><div id="stack"><img id="behind" alt=""><img id="after" alt=""><button id="photo"><img alt=""><span></span></button></div><button id="next" aria-label="Siguiente">›</button></div>
+<div id="dots"></div><button data-next>Descubre los deseos →</button></section>
+<section hidden id="game"><small id="count"></small><h2>Constelación de deseos</h2><div class="guide">Toca las estrellas fugaces y descubre los deseos que he pedido para ti.</div><div id="stars"><canvas id="map"></canvas><button id="comet" aria-label="Atrapa la estrella"></button></div><p aria-live="polite"></p><button data-next hidden>Pide tu propio deseo →</button></section>
+<section hidden id="wish"><small>UNA NOTA AL CIELO</small><h2>Tu farol de los deseos</h2><div id="lamp"><span class="paper"></span><i></i><b>✧</b></div><input maxlength="120" placeholder="Pide un deseo para 2027…" aria-label="Tu deseo"><p>Si prefieres, puedes pedirlo en silencio. Tu deseo no se guarda.</p><button id="fly">Enciende el farol y déjalo volar</button></section>
+<section hidden id="letter"><small>UNA NOTA PARA TI</small><button id="mail" aria-label="Abre la carta"><span class="insert" aria-hidden="true"><span></span></span><i></i><b>✦</b></button><p>Toca el sello</p><article hidden></article><button data-next hidden>Da la bienvenida al año nuevo →</button></section>
+<section hidden id="end"><h2>¡Feliz Año Nuevo!</h2><div class="souvenir">
+<button id="leftPic" aria-label="Foto anterior">‹</button>
+<canvas id="ticket" width="1200" height="1560" role="img" aria-label="Tarjeta de Año Nuevo con foto"></canvas>
+<button id="rightPic" aria-label="Foto siguiente">›</button></div>
+<button id="pick">Añadir una foto</button><input type="file" accept="image/*" id="local" hidden>
+<div id="notice" role="status"></div><a download="Midnight-2027.png">Descarga tu recuerdo ↓</a><button type="button" id="again">Volver al inicio ↺</button></section>
+</main><dialog><button aria-label="Cerrar">×</button><img alt=""></dialog>
+<audio loop src="midnight.mp3"></audio><!--ONIZLE--><script src="script.js?ozel=1"></script></body></html>
